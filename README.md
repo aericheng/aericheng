@@ -10,16 +10,16 @@ I'm interested in machine learning, robotics, and computer vision — currently 
 - **[atcc-sysblade](https://github.com/aericheng/atcc-sysblade)** — National runner-up, ATCC 23rd: Sysblade HyperBuffer — hybrid LFP+LIC BBU with a battery digital twin SaaS ([live demo](https://sysblade-atcc.vercel.app))
 - **Pocket Petfolio (口袋寵股)** — Portfolio Doctor: turns a brokerage screenshot into a plain-language portfolio check-up, with a virtual pet that grows with your holdings — AWS Summit Taipei 2026 AI Everywhere Hackathon (Next.js + Amazon Bedrock/Transcribe) ([live demo](https://petfolio.robothanzo.dev/) · [demo video](https://youtu.be/vmh9G6_JT6w))
 - **[youtube-generator](https://github.com/aericheng/youtube-generator)** — fully automated daily YouTube pipeline: research → script → render → scheduled upload, running unattended on Windows Task Scheduler
-- **[NYCU-2025Fall-Database-Systems](https://github.com/aericheng/NYCU-2025Fall-Database-Systems)** — NBA stats web app (course final project, Flask + SQLite)
+- **[NYCU-2025Fall-Database-Systems](https://github.com/aericheng/NYCU-2025Fall-Database-Systems)** *(archived)* — NBA stats web app (course final project, Flask + SQLite)
 
 ## Tools & side projects
 
 - **[plane-discord-bot](https://github.com/aericheng/plane-discord-bot)** — Discord bot that creates Plane issues from chat and syncs them to Google Calendar (Node.js + discord.js)
 - **[claude-status-bot](https://github.com/aericheng/claude-status-bot)** — self-updating Discord dashboard for Claude service status and account usage, with incident and threshold alerts
 - **[nihongo-app](https://github.com/aericheng/nihongo-app)** — JLPT vocabulary web app with quizzes and cross-device sync (React + TypeScript + Supabase)
-- **[remove-blur](https://github.com/aericheng/remove-blur)** — single-image motion deblurring with HI-Diff and 8-way test-time augmentation
-- **[hackmd-pdf](https://github.com/aericheng/hackmd-pdf)** — Chrome extension that exports HackMD notes to PDF with full LaTeX/MathJax rendering
-- **[grade-management](https://github.com/aericheng/grade-management)** — Chrome extension that fetches NYCU semester grades into a side panel
+- **[remove-blur](https://github.com/aericheng/remove-blur)** *(archived)* — single-image motion deblurring with HI-Diff and 8-way test-time augmentation
+- **[hackmd-pdf](https://github.com/aericheng/hackmd-pdf)** *(archived)* — Chrome extension that exports HackMD notes to PDF with full LaTeX/MathJax rendering
+- **[grade-management](https://github.com/aericheng/grade-management)** *(archived)* — Chrome extension that fetches NYCU semester grades into a side panel
 - **[slack-paper-bot](https://github.com/aericheng/slack-paper-bot)** *(archived)* — Slack bot that turned paper links shared in a channel into weekly Gemini-generated digests, on GitHub Actions cron
 
 ## Research & coursework
