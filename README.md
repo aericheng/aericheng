@@ -4,7 +4,7 @@ Third-year CS student at **National Yang Ming Chiao Tung University** ([Arete Ho
 
 - **Now:** senior thesis in Prof. Yu-Lun Liu's Computer Vision & Generative Models Lab, on correcting inconsistent world-model-generated keyframes for 3D Gaussian Splatting reconstruction; part-time research assistant at the AUO–NYCU Joint R&D Center (LLM agents and their evaluation).
 - **Looking for:** a research or engineering internship in 3D vision, generative models or robot learning for summer 2027; applying to graduate programmes in late 2027.
-- **Contact:** aericheng@gmail.com
+- **Contact:** aericheng@gmail.com · [LinkedIn](https://www.linkedin.com/in/aericheng/)
 
 ## Selected work
 
