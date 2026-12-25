@@ -15,7 +15,7 @@ Third-year undergraduate in the [Arete Honors Program](https://aretehp.nycu.edu.
 | **[atcc-sysblade](https://github.com/aericheng/atcc-sysblade)** | Battery digital-twin SaaS for a hybrid LFP+LIC backup unit | National runner-up, ATCC 23rd ([live demo](https://sysblade-atcc.vercel.app)) |
 | **[voicemotion](https://github.com/aericheng/voicemotion)** | Team project: offline voice-controlled dexterous hand with on-MCU keyword spotting | 1st prize, MakeNTU 2026 Panjit corporate award. My part: the keyword-spotting pipeline (data collection and labelling tools, DS-CNN training, INT8 quantisation) |
 
-Also: [Pocket Petfolio](https://github.com/aericheng/PocketPetfolio) (team project; the AWS Summit Taipei 2026 hackathon version ran on Amazon Bedrock, in the [`AWS-Hackathon` branch](https://github.com/aericheng/PocketPetfolio/tree/AWS-Hackathon); the current version uses GPT-5.6 through the Codex CLI, [live demo](https://petfolio.robothanzo.dev/)) · [remove-blur](https://github.com/aericheng/remove-blur) (HI-Diff motion deblurring) · [youtube-generator](https://github.com/aericheng/youtube-generator) (paper-explainer video pipeline)
+Also: [Pocket Petfolio](https://github.com/aericheng/PocketPetfolio) (team project; the AWS Summit Taipei 2026 hackathon version ran on Amazon Bedrock, in the [`AWS-Hackathon` branch](https://github.com/aericheng/PocketPetfolio/tree/AWS-Hackathon); the current version uses GPT-5.6 through the Codex CLI, [live demo](https://petfolio.robothanzo.dev/)) · [remove-blur](https://github.com/aericheng/remove-blur) (HI-Diff motion deblurring)
 
 ## Research
 
