@@ -2,7 +2,7 @@
 
 Third-year undergraduate in the [Arete Honors Program](https://aretehp.nycu.edu.tw/) at **National Yang Ming Chiao Tung University**, focusing on computer science. I work on **3D reconstruction, generative models and reinforcement learning**.
 
-- **Now:** senior thesis on correcting inconsistent world-model-generated keyframes for 3D Gaussian Splatting reconstruction (Prof. Yu-Lun Liu's lab).
+- **Now:** senior thesis on correcting inconsistent world-model-generated keyframes for 3D Gaussian Splatting reconstruction (Prof. Yu-Lun Liu's lab). Part I passed its oral defence in December 2026.
 - **Looking for:** a research or engineering internship in 3D vision, generative models or robot learning for summer 2027; applying to graduate programmes in late 2027.
 - **Contact:** aericheng@gmail.com · [LinkedIn](https://www.linkedin.com/in/aericheng/)
 
